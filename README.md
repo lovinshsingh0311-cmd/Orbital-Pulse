@@ -55,7 +55,7 @@ Orbital Pulse solves this by converting complex data into visual charts and expl
 
 
 ## Live Demo Link
-(Click here to test)[https://orbital-pulse-omega.vercel.app/]
+[Click here to test](https://orbital-pulse-omega.vercel.app/)
 
 
 ---
