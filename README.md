@@ -1,29 +1,59 @@
-# Welcome to your Lovable project
+# Orbital Pulse 🌍🛰️
 
-This project was built with [Lovable](https://lovable.dev).
+**Climate & Space Data Explorer for School Students**
 
-## Build with Lovable
+Orbital Pulse is an interactive web application that turns complex public scientific datasets into clear charts and simple language explanations. Designed especially for students aged 12–18, it helps young learners understand climate change and space data without getting lost in scientific jargon.
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+---
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+## ✨ Features
 
-## Development
+- **Live Location-Based Data**  
+  Detects your location and shows real-time local climate information (temperature, humidity, air quality, UV index, wind, sunrise/sunset) with student-friendly explanations.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+- **Interactive Global Datasets**  
+  Explore important public scientific datasets:
+  - Global Temperature Anomaly
+  - Atmospheric CO₂ Levels
+  - Sea Level Rise
+  - Arctic Sea Ice Extent
+  - Solar Activity (Sunspot Numbers)
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+- **Simple Language Explanations**  
+  Every chart comes with clear, easy-to-understand descriptions.  
+  Includes an “Explain like I’m 12” mode for even simpler language.
 
-## Built with
+- **Comparison Mode**  
+  Overlay two datasets to see relationships (e.g. Temperature vs CO₂).
 
-- TanStack Start
-- TypeScript
+- **Beautiful Visual Experience**  
+  - Dark cosmic theme with aurora/nebula gradients
+  - Soft particle animations
+  - Holographic card effects
+  - Smooth micro-interactions
+
+- **Mobile Responsive**  
+  Works smoothly on phones, tablets, and desktops.
+
+---
+
+## 🎯 Real-World Problem
+
+Public scientific datasets are difficult for school students to understand.  
+Orbital Pulse solves this by converting complex data into visual charts and explaining them in simple, everyday language.
+
+---
+
+## 🛠️ Tech Stack
+
 - React
 - Tailwind CSS
+- Framer Motion (animations)
+- Recharts / Chart.js (data visualization)
+- Open-Meteo API (live weather & air quality – no API key required)
+- Browser Geolocation API
+
+---
+
+Writer 
+Lovinsh Singh
